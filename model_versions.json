@@ -1,0 +1,24 @@
+[
+  {
+    "version": 1,
+    "timestamp": "2026-05-02 16:00:03",
+    "action": "initial_train",
+    "record_count": 433814,
+    "top1_accuracy": 99.97,
+    "top3_accuracy": 100.0,
+    "cache_file": "concept_index_v2.pkl",
+    "model": "SapBERT+TF-IDF v2.7",
+    "notes": "First-time build from data.xlsx. Will never retrain this data again."
+  },
+  {
+    "version": 2,
+    "timestamp": "2026-05-02 17:39:32",
+    "action": "smart_incremental_update",
+    "record_count": 498527,
+    "top1_accuracy": 99.97,
+    "top3_accuracy": 100.0,
+    "cache_file": "concept_index_v2.pkl",
+    "model": "SapBERT+TF-IDF v2.7",
+    "notes": "+64,709 new rows merged (old data untouched)"
+  }
+]

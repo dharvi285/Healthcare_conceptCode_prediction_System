@@ -1,0 +1,27 @@
+{
+  "evaluated_at": "2026-05-02 15:58:16",
+  "test_sample_count": 3000,
+  "top1_correct": 2999,
+  "top3_correct": 3000,
+  "top1_accuracy_pct": 99.97,
+  "top3_accuracy_pct": 100.0,
+  "evaluation_time_secs": 2113.6,
+  "model_version": "SapBERT+TF-IDF v2.7",
+  "match_type_breakdown": {
+    "Exact Match": 3000
+  },
+  "failure_examples": [
+    {
+      "concept_name": "malignant neoplasm of carotid body",
+      "concept_class_id": "disorder",
+      "true_code": "188342008",
+      "predicted_top1": "447883002",
+      "top3_codes": [
+        "447883002",
+        "188342008",
+        "93740003"
+      ],
+      "in_top3": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "concept_name": "mccall culdoplasty",
+    "concept_class_id": "procedures",
+    "correct_code": "38748006",
+    "domain": "Procedure",
+    "vocabulary": "SNOMED CT",
+    "corrected_at": "2026-05-02 16:03:01",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "simple mastectomy",
+    "concept_class_id": "procedures",
+    "correct_code": "172043006",
+    "domain": "User Correction",
+    "vocabulary": "",
+    "corrected_at": "2026-05-02 16:05:11",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "prostatectomy",
+    "concept_class_id": "procedures",
+    "correct_code": "90470006",
+    "domain": "User Correction",
+    "vocabulary": "",
+    "corrected_at": "2026-05-02 16:08:37",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "bilateral mastectomy",
+    "concept_class_id": "procedures",
+    "correct_code": "27865001",
+    "domain": "User Correction",
+    "vocabulary": "",
+    "corrected_at": "2026-05-02 16:12:12",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "sedative, hypnotic, or anxiolytic dependence with sedative, hypnotic, or anxiolytic-induced persisting dementia",
+    "concept_class_id": "conditions",
+    "correct_code": "F13.27",
+    "domain": "Unknown",
+    "vocabulary": "ICD-10-CM",
+    "corrected_at": "2026-05-02 20:39:09",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "abd pain",
+    "concept_class_id": "clinical finding",
+    "correct_code": "21522001",
+    "domain": "Condition",
+    "vocabulary": "SNOMED CT",
+    "corrected_at": "2026-05-05 13:02:41",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "displacement of carotid arterial bypass graft",
+    "concept_class_id": "conditions",
+    "correct_code": "45136001",
+    "domain": "Unknown",
+    "vocabulary": "SNOMED-CT",
+    "corrected_at": "2026-06-04 03:48:32",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "cholera due to vibrio cholerae 01, biovar cholerae",
+    "concept_class_id": "condition",
+    "correct_code": "240349003",
+    "domain": "Unknown",
+    "vocabulary": "SNOMED-CT",
+    "corrected_at": "2026-06-15 21:27:50",
+    "correction_count": 1,
+    "source": "user_feedback"
+  },
+  {
+    "concept_name": "salmonella meningitis",
+    "concept_class_id": "condition",
+    "correct_code": "449083008",
+    "domain": "User Added",
+    "vocabulary": "",
+    "corrected_at": "2026-06-15 21:31:35",
+    "correction_count": 1,
+    "source": "user_feedback"
+  }
+]
